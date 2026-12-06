@@ -1,0 +1,219 @@
+\documentclass[12pt]{article}
+\usepackage{sbc-template}
+\usepackage{graphicx,url}
+\usepackage[utf8]{inputenc}
+\usepackage[brazilian]{babel}
+\usepackage{float}
+
+
+\sloppy
+
+\title{TerraByte AI - Assistente Virtual Inteligente 3D}
+
+\author{Roberta Cristina Gonçalves Fuccio\inst{1}}
+
+\address{Instituto Federal de Educação, Ciência e Tecnologia do Sudeste de Minas Gerais (IF Sudeste MG) \\ Campus Manhuaçu\\
+Realeza, Manhuaçu -- MG
+\email{robertafuccio0@gmail.com}
+}
+
+\begin{document} 
+
+\maketitle
+
+\begin{abstract}
+ This work presents the development of TerraByte AI, an interactive virtual assistant represented by a 3D model of the mascot for "Atlética TerraByte"—the student athletic association at the Federal Institute of Southeast Minas Gerais, Manhuaçu Campus. It was developed with the goal of providing a more dynamic and intuitive interaction between the user and the system. The project integrates natural language processing, voice recognition, and speech synthesis with a 3D visual representation of the mascot, enabling users to engage in conversation through voice commands. The application leverages web technologies to build the interface and facilitate integration between the virtual character and the artificial intelligence service. The mascot’s behavior is enhanced by animations implemented in JavaScript, which represent various states such as resting, speaking, and thinking. This project explores the personification of artificial intelligence systems through an interactive interface combined with three-dimensional elements.
+
+\textbf{Keywords:} Artificial Intelligence; Virtual Assistant; Three-Dimensional Model; Human-Computer Interaction; Voice Recognition.
+
+ 
+\end{abstract}
+     
+\begin{resumo} 
+  Este trabalho apresenta o desenvolvimento do TerraByte AI, um assistente virtual interativo representado por um modelo 3D do mascote da Atlética TerraByte, do Instituto Federal do Sudeste de Minas Gerais - Campus Manhuaçu. Foi desenvolvido com o objetivo de proporcionar uma interação mais dinâmica e intuitiva entre o usuário e o sistema. O projeto consiste na integração de recursos de processamento de linguagem natural, reconhecimento de voz e fala, junto de uma representação visual por meio de um modelo tridimensional do mascote, permitindo que o usuário estabeleça uma conversa por meio de comandos de voz. A aplicação utiliza tecnologias web para a construção da interface e para a integração entre o personagem virtual e o serviço de inteligência artificial. O comportamento do mascote é complementado por animações implementadas em JavaScript, que permitem representar estados como repouso, fala e pensamento. O projeto busca explorar a personificação de sistemas de inteligência artificial por meio de uma interface interativa, combinada a elementos tridimensionais.
+
+\textbf{Palavras-chave:} Inteligência Artificial; Assistente Virtual; Modelo Tridimensional; Interação Humano-Computador; Reconhecimento de Voz.
+
+ 
+\end{resumo}
+
+\section{Introdução}
+
+
+A evolução das tecnologias de inteligência artificial tem ampliado significativamente as possibilidades de desenvolvimento de sistemas computacionais, permitindo a criação de aplicações cada vez mais capazes de compreender solicitações, processar informações e estabelecer interações com os usuários. Assistentes virtuais, sistemas conversacionais e modelos de linguagem são exemplos dessas aplicações, que possibilitam obter informações, esclarecer dúvidas e executar tarefas por meio de comandos em linguagem natural. Esses avanços têm contribuído para transformar a maneira como as pessoas interagem com a tecnologia, tornando a comunicação com sistemas computacionais cada vez mais próxima da linguagem utilizada no cotidiano.
+
+Apesar dos avanços nesses sistemas, muitas interfaces conversacionais ainda utilizam predominantemente elementos textuais, apresentando a interação de maneira limitada aos campos de entrada e às respostas exibidas na tela. Embora esse formato seja funcional, ele nem sempre proporciona uma experiência visualmente expressiva ou transmite elementos que aproximem a comunicação de uma interação mais natural. Nesse contexto, a utilização de personagens virtuais representa uma possibilidade de tornar a comunicação mais visual e dinâmica, associando as respostas geradas por inteligência artificial a movimentos, expressões e comportamentos de um personagem.
+
+A representação de assistentes virtuais por meio de mascotes tridimensionais também permite explorar diferentes recursos de interação, combinando elementos de computação gráfica, animação e tecnologias de processamento de linguagem natural. A utilização de comandos de voz, por exemplo, possibilita que os usuários estabeleçam uma comunicação sem depender exclusivamente de interações textuais, enquanto os movimentos do personagem podem fornecer respostas visuais às ações realizadas. Dessa maneira, a interface deixa de ser apenas um meio de apresentação de informações e passa a incorporar elementos visuais que complementam a experiência de utilização.
+
+Nesse contexto, o TerraByte AI foi desenvolvido com a proposta de personificar um assistente de inteligência artificial por meio de um mascote tridimensional associado à identidade da Atlética TerraByte. O projeto busca explorar uma forma alternativa de interação com sistemas conversacionais, utilizando um personagem virtual como representação visual da inteligência artificial e aproximando a aplicação da identidade visual da organização.
+
+A aplicação integra tecnologias de desenvolvimento web, recursos de reconhecimento e síntese de voz e um modelo de inteligência artificial executado localmente. Além disso, utiliza animações controladas por código para proporcionar respostas visuais durante a interação, associando determinados movimentos do personagem aos estados de funcionamento do assistente e à reprodução de suas respostas em áudio.
+
+Dessa forma, o desenvolvimento do TerraByte AI busca demonstrar como a integração entre inteligência artificial, computação gráfica tridimensional e tecnologias de interação por voz pode contribuir para a construção de interfaces conversacionais mais dinâmicas e expressivas. O projeto também permite explorar aspectos relacionados à Interação Humano-Computador, especialmente no que diz respeito à facilidade de utilização, à experiência do usuário e à importância de considerar diferentes necessidades de interação durante o desenvolvimento de aplicações.
+
+\section{Objetivos}
+
+O objetivo deste projeto é desenvolver um assistente virtual interativo, representado por um personagem tridimensional capaz de estabelecer conversas com os usuários por meio de comandos de voz, utilizando recursos de inteligência artificial para interpretar solicitações e gerar respostas em linguagem natural.
+
+Busca-se integrar tecnologias de desenvolvimento web, elementos gráficos tridimensionais e processamento de linguagem natural, associando o modelo de inteligência artificial a uma interface visual que proporcione uma experiência de interação mais dinâmica e expressiva. Além disso, pretende-se implementar recursos de reconhecimento e síntese de voz, permitindo a comunicação oral entre o usuário e o mascote, bem como animações controladas por programação que representem visualmente os diferentes estados da interação.
+
+Também se busca integrar um modelo de linguagem executado localmente e um mecanismo de pesquisa na internet, ampliando as possibilidades de resposta do assistente diante de solicitações que envolvam informações externas ou atualizadas.
+
+Por fim, o projeto busca explorar a aplicação de conceitos de Interação Humano-Computador no desenvolvimento de assistentes virtuais, considerando aspectos como facilidade de utilização, experiência do usuário e acessibilidade.
+
+\section{Desenvolvimento do Protótipo} 
+\subsection{Concepção e modelagem do personagem}
+O desenvolvimento do personagem tridimensional iniciou-se a partir de uma imagem de referência que representava o mascote da Atlética Terrabyte. Para transformar a imagem de referência em um modelo tridimensional,
+foi utilizada a ferramenta Hunyuan 3D, disponibilizada pela Tencent
+\cite{tencent_hunyuan3d}. A ferramenta utiliza recursos de inteligência artificial para gerar modelos tridimensionais a partir de imagens de entrada.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{Relatório/img/Modelo 3D.png}
+    \caption{Modelo 3D gerado pela ferramenta Hunyuan 3D}
+    
+\end{figure}
+
+Após a geração do modelo, foi utilizado o software Blender para realizar sua preparação e organização. Nessa etapa, as diferentes partes do personagem foram separadas, incluindo elementos como cabeça, tronco, braços e rodas, de modo a permitir o controle individual desses componentes.
+
+Essa etapa foi fundamental para viabilizar a implementação das animações, uma vez que a movimentação independente das partes do robô exigia que sua estrutura estivesse devidamente organizada. Após os ajustes, o modelo foi exportado em formato compatível com a aplicação web, permitindo sua integração ao ambiente tridimensional desenvolvido com A-Frame.
+
+\subsection{Desenvolvimento da interface}
+A interface do protótipo foi desenvolvida utilizando HTML, CSS, JavaScript e A-Frame. Essas tecnologias foram utilizadas em conjunto para estruturar os elementos da aplicação, definir sua apresentação visual, controlar os eventos de interação e incorporar o personagem tridimensional ao ambiente web.
+
+O A-Frame foi empregado na construção da cena tridimensional responsável por apresentar o mascote. Por meio dele, foi possível carregar o modelo, posicioná-lo no ambiente e integrá-lo aos scripts responsáveis pelo controle de seus movimentos.
+
+Os elementos visuais da interface foram organizados de maneira a destacar o personagem e facilitar a utilização das funcionalidades disponíveis. Também foram implementados controles para iniciar e encerrar a comunicação, permitindo que o usuário gerencie o funcionamento do assistente.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{Relatório/img/InterfaceTerraByte.png}
+    \caption{Interface}
+    
+\end{figure}
+
+A utilização de tecnologias web possibilitou reunir os diferentes componentes em uma interface executada diretamente no navegador, dispensando a instalação de um programa específico para sua visualização. Entretanto, o funcionamento completo do TerraByte AI depende da execução de um servidor local desenvolvido com Node.js e Express, além do serviço Ollama, responsável por executar o modelo de inteligência artificial. Dessa forma, embora a interface seja acessada pelo navegador, os serviços necessários ao processamento das mensagens devem estar previamente configurados e em execução no computador.
+
+\subsection{Integração com o sistema de inteligência artificial}
+Para a geração das respostas, o TerraByte AI utiliza o Ollama como ambiente de execução local de modelos de linguagem, com o modelo Qwen 2.5 3B. O Ollama permite executar o modelo no próprio computador, disponibilizando um serviço local responsável por receber as solicitações e retornar as respostas geradas. O Qwen 2.5 3B é responsável pelo processamento das mensagens em linguagem natural, considerando as informações recebidas e o contexto da conversa para produzir respostas ao usuário.
+
+A comunicação entre a interface e o serviço de inteligência artificial é intermediada por um servidor desenvolvido com Node.js e Express. O Node.js permite executar código JavaScript no lado do servidor, enquanto o Express auxilia na organização das funcionalidades responsáveis pelo recebimento e processamento das solicitações.
+
+Quando o usuário realiza uma solicitação por voz, o navegador utiliza o recurso de reconhecimento de fala para transformar o áudio em texto. Em seguida, a interface encaminha a mensagem ao servidor, que realiza o tratamento dos dados recebidos e organiza as mensagens anteriores da conversa. Esse histórico é enviado junto à nova solicitação, permitindo que o modelo considere o contexto das interações anteriores na elaboração da resposta.
+
+Após organizar as mensagens, o servidor realiza uma requisição ao serviço disponibilizado pelo Ollama, que executa o modelo Qwen 2.5 3B e retorna o conteúdo gerado. A resposta é então encaminhada à interface, onde é apresentada ao usuário e reproduzida por meio do recurso de síntese de voz do navegador.
+
+A utilização de um servidor intermediário permite separar as responsabilidades da aplicação. Enquanto a interface é responsável pela interação com o usuário, pelo reconhecimento de voz e pela apresentação das respostas, o servidor concentra a comunicação com o modelo de linguagem, o tratamento das mensagens e os mecanismos complementares de processamento. Essa organização também evita que a interface precise se comunicar diretamente com o serviço local do Ollama.
+
+Além da geração de respostas pelo modelo, o servidor possui um mecanismo complementar de pesquisa na internet, utilizando o DuckDuckGo. Inicialmente, a aplicação analisa o conteúdo da solicitação para identificar situações em que informações externas ou atualizadas podem ser necessárias. Quando essa necessidade é identificada, o servidor realiza uma pesquisa por meio desse mecanismo de busca.
+
+Os resultados obtidos são extraídos e organizados para serem encaminhados ao modelo de linguagem como informações complementares. Dessa forma, o Qwen pode considerar os dados encontrados durante a pesquisa na elaboração da resposta. Esse mecanismo amplia as possibilidades de utilização do assistente, especialmente em solicitações que envolvem notícias, informações recentes ou outros conteúdos que podem não estar disponíveis no conhecimento previamente adquirido pelo modelo.
+
+\subsection{Reconhecimento e síntese de voz}
+A interação com o TerraByte AI foi projetada para ocorrer exclusivamente por meio da comunicação por voz. Para implementar esse recurso, a aplicação utiliza a API Web Speech, disponibilizada pelos navegadores compatíveis, que oferece funcionalidades de reconhecimento e síntese de fala.
+
+O reconhecimento de voz é responsável por capturar as solicitações realizadas pelo usuário e convertê-las em texto. Esse conteúdo é posteriormente encaminhado ao servidor para processamento pelo modelo de inteligência artificial. Após receber a resposta, a aplicação utiliza a funcionalidade de síntese de voz para realizar sua reprodução em áudio.
+
+Esse processo permite estabelecer um fluxo de comunicação no qual o usuário fala diretamente com o mascote e recebe as respostas oralmente, sem a necessidade de digitar suas solicitações em um campo de texto. A escolha desse formato busca proporcionar uma interação mais próxima de uma conversa convencional, utilizando a voz como principal meio de comunicação entre o usuário e o assistente virtual.
+\subsection{Animações do personagem}
+As animações do TerraByte AI foram desenvolvidas com o objetivo de tornar a interação com o mascote mais dinâmica e transmitir visualmente os diferentes estados de funcionamento do assistente. Para isso, foram implementadas animações controladas por JavaScript, permitindo movimentar diferentes partes do modelo tridimensional, como a cabeça, os braços e as rodas.
+
+Os movimentos foram associados aos eventos de interação com o sistema, buscando estabelecer uma relação entre o comportamento visual do personagem e as ações realizadas pelo usuário. Dessa forma, o mascote pode apresentar movimentos durante a interação, reforçando a sensação de que está participando ativamente da conversa.
+
+As rodas também receberam movimentos controlados por programação, sendo acionadas durante a interação e interrompidas quando a conversa é encerrada. Essa lógica permite que as animações acompanhem o estado da aplicação, evitando movimentos desnecessários quando o assistente não está em funcionamento.
+
+Além dos movimentos corporais, foi implementado um efeito de pulsação nos olhos do personagem durante a reprodução das respostas em áudio. Como o modelo tridimensional não possui movimentação labial, esse recurso foi utilizado como uma alternativa visual para representar a fala do mascote. A intensidade e o ritmo da pulsação acompanham a reprodução do áudio, criando uma associação entre a comunicação sonora e o comportamento visual do personagem. Esse efeito contribui para transmitir a sensação de que o mascote está falando, mesmo sem movimentação da boca, tornando a interação mais expressiva. Dessa forma, os olhos assumem também uma função comunicativa, complementando as demais animações e reforçando a relação entre o usuário e o assistente virtual.
+
+\subsection{Integração dos componentes}
+
+
+A integração do protótipo reúne a interface tridimensional, o servidor desenvolvido com Node.js e Express, o modelo de inteligência artificial executado pelo Ollama e os recursos de reconhecimento e síntese de voz em um único fluxo de interação.
+
+Inicialmente, o usuário inicia a comunicação por meio do botão disponibilizado na interface. A aplicação ativa o reconhecimento de voz e aguarda a solicitação. Após a identificação da fala, o conteúdo reconhecido é encaminhado ao servidor, que realiza o tratamento da mensagem e a envia ao modelo de linguagem para processamento.
+
+Em seguida, a resposta gerada é retornada à interface e reproduzida por meio da síntese de voz do navegador. Durante a reprodução, os olhos do personagem apresentam o efeito de pulsação, enquanto os demais movimentos são controlados de acordo com os eventos e estados da interação.
+
+O encerramento da conversa também é controlado pela interface. Quando o usuário aciona o botão correspondente, o sistema interrompe o reconhecimento de voz e a reprodução do áudio, além de desativar os movimentos das rodas. Dessa forma, os diferentes componentes acompanham o estado da comunicação, mantendo a sincronização entre os recursos de voz, o processamento das mensagens e as animações do mascote.
+
+Essa integração permite que o TerraByte AI funcione como uma aplicação unificada, na qual os recursos de inteligência artificial e computação gráfica atuam de maneira complementar para proporcionar uma experiência de interação por voz com um personagem tridimensional.
+
+\section{Avaliação do Protótipo}
+
+A avaliação do protótipo do TerraByte AI foi realizada por meio de testes de usabilidade com diferentes pessoas, que utilizaram o sistema e compartilharam suas percepções sobre a experiência de interação. O objetivo foi identificar possíveis dificuldades de utilização, avaliar a facilidade de uso e levantar aspectos que poderiam ser aprimorados.
+
+De modo geral, os participantes apresentaram opiniões distintas sobre a experiência. Parte deles considerou o sistema intuitivo e fácil de utilizar, relatando não ter encontrado dificuldades significativas durante a interação. Esses resultados indicam que a proposta de comunicação com o mascote por meio de comandos de voz pode proporcionar uma experiência simples e acessível para usuários familiarizados com esse tipo de tecnologia.
+
+Entretanto, outros participantes apontaram limitações relacionadas ao fato de a comunicação com o TerraByte AI ocorrer exclusivamente por voz. Uma das principais dificuldades relatadas foi a precisão do reconhecimento de fala, que, em determinadas situações, apresentou problemas para identificar corretamente algumas palavras. Também foi observado que aspectos como a entonação e a identificação de acentos e sinais de pontuação nem sempre são interpretados adequadamente, podendo comprometer a compreensão das solicitações e, consequentemente, influenciar a qualidade das respostas geradas pelo sistema.
+
+Além das dificuldades relacionadas à interação por voz, alguns participantes relataram inconsistências no conteúdo das respostas fornecidas pela inteligência artificial. Foram identificadas situações em que dúvidas consideradas simples receberam respostas incorretas ou incompletas. Em outros casos, o assistente informava não ter encontrado determinada informação ou não possuir acesso a ela, mas, contraditoriamente, apresentava links que continham justamente o conteúdo solicitado. Essa inconsistência pode gerar dúvidas quanto à confiabilidade das informações fornecidas e demonstra que o mecanismo de pesquisa e a integração dos resultados com o modelo de linguagem ainda apresentam limitações. Dessa forma, observa-se que a qualidade da interação não depende apenas do reconhecimento adequado das solicitações, mas também da capacidade do sistema de interpretar e utilizar corretamente as informações disponíveis.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{Relatório/img/Resposta a uma pergunta.png}
+    \caption{Pergunta respondida corretamente}
+    
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1.0\textwidth]{Relatório/img/Resposta  incorreta a uma pergunta.png}
+    \caption{Pergunta respondida incorretamente}
+    
+\end{figure}
+
+Outro ponto importante levantado durante a avaliação foi a questão da acessibilidade. A obrigatoriedade da comunicação por voz representa uma barreira para pessoas com deficiências ou limitações relacionadas à fala, que podem encontrar dificuldades ou até mesmo ficar impossibilitadas de utilizar o sistema. Dessa forma, embora a interação exclusivamente por voz contribua para a proposta de tornar o mascote mais interativo e aproximar a experiência de uma conversa natural, essa escolha também restringe o público capaz de utilizar a aplicação.
+
+A partir dos feedbacks recebidos, foi possível identificar que, apesar de o protótipo apresentar facilidade de uso para parte dos participantes, ainda existem aspectos que podem ser aprimorados, principalmente em relação à precisão do reconhecimento de voz, à confiabilidade das respostas e à acessibilidade.
+
+Assim, a avaliação permitiu identificar tanto os aspectos positivos quanto as limitações do protótipo, demonstrando a importância de considerar diferentes perfis de usuários durante o desenvolvimento de interfaces interativas. Os resultados também evidenciam que a facilidade de uso, por si só, não garante uma experiência satisfatória, sendo necessário considerar também a precisão das informações, a confiabilidade das respostas e as diferentes necessidades e condições de acesso dos usuários.
+\section{Resultados e Discussão}
+
+O desenvolvimento do TerraByte AI resultou em um protótipo funcional de um mascote virtual tridimensional integrado a um sistema de inteligência artificial, capaz de interagir com os usuários por meio de comandos de voz. A aplicação permitiu explorar a utilização de modelos de linguagem em conjunto com recursos de reconhecimento e síntese de fala, proporcionando uma experiência de interação que busca aproximar a comunicação com sistemas de inteligência artificial de uma conversa natural. A utilização de animações controladas por programação também possibilitou associar movimentos e efeitos visuais às respostas do assistente, contribuindo para tornar a interação mais expressiva.
+
+Durante a avaliação do protótipo, os resultados demonstraram que a proposta foi bem recebida por parte dos participantes, que consideraram a utilização simples e intuitiva, sem identificar dificuldades significativas durante a interação. Esse retorno demonstra que a combinação entre o mascote tridimensional e a comunicação por voz pode contribuir para tornar a experiência de utilização mais dinâmica e interessante.
+
+Por outro lado, os testes também evidenciaram limitações importantes. As dificuldades relacionadas ao reconhecimento de determinadas palavras e à interpretação adequada da fala demonstraram que a experiência depende diretamente da precisão da tecnologia utilizada. A ausência de uma interpretação consistente de elementos da comunicação, como entonação, acentuação e pontuação, pode interferir na compreensão das solicitações e na qualidade das respostas produzidas pela inteligência artificial.
+
+Além das limitações relacionadas ao reconhecimento de voz, alguns participantes identificaram inconsistências nas respostas fornecidas pelo assistente. Foram relatadas situações em que dúvidas simples receberam respostas incorretas ou incompletas. Em determinados casos, o TerraByte AI informava não ter encontrado uma informação ou não possuir acesso a determinado conteúdo, mas apresentava, em seguida, links que continham justamente as informações solicitadas. Essa contradição evidencia dificuldades na interpretação e utilização dos resultados obtidos por meio das pesquisas externas, podendo comprometer a confiabilidade das respostas e gerar dúvidas sobre a precisão das informações apresentadas ao usuário.
+
+Além das limitações técnicas, a avaliação levantou uma questão importante relacionada à inclusão. A utilização exclusiva da voz como meio de comunicação restringe o acesso de pessoas com deficiências ou limitações relacionadas à fala. Esse aspecto demonstra que uma interface considerada simples por determinado grupo de usuários não necessariamente atende às necessidades de todos os públicos.
+
+Diante dos resultados obtidos, observa-se que o TerraByte AI conseguiu demonstrar a viabilidade da proposta de integrar um mascote virtual tridimensional a uma inteligência artificial conversacional. Entretanto, os feedbacks também evidenciaram que a experiência pode ser aprimorada, especialmente por meio da inclusão de alternativas de interação, do aperfeiçoamento do reconhecimento de voz e da melhoria da consistência das respostas geradas pelo sistema. Dessa forma, os resultados reforçam a importância de considerar não apenas o funcionamento técnico da aplicação, mas também a confiabilidade das informações fornecidas e a diversidade de necessidades dos usuários durante o desenvolvimento de sistemas interativos.
+
+\section{Conclusão}
+O desenvolvimento do TerraByte AI permitiu explorar a integração entre inteligência artificial, computação gráfica tridimensional e tecnologias de interação por voz. A proposta de representar um assistente virtual por meio de um mascote possibilitou a construção de uma interface que combina respostas conversacionais com movimentos e elementos visuais, buscando tornar a interação mais dinâmica e aproximar a experiência de utilização de uma conversa natural.
+
+A utilização de tecnologias web possibilitou integrar o modelo tridimensional aos recursos de reconhecimento e síntese de voz, enquanto as animações controladas por programação permitiram associar os movimentos do personagem aos diferentes estados da interação, contribuindo para transmitir respostas visuais às ações realizadas pelo usuário. Além disso, a integração do Ollama com o modelo Qwen 2.5 3B possibilitou a execução local da inteligência artificial, enquanto o mecanismo de pesquisa por meio do DuckDuckGo ampliou a capacidade do assistente de obter informações externas para complementar suas respostas.
+
+Os testes de usabilidade realizados foram importantes para compreender a experiência dos usuários e identificar aspectos positivos e limitações do protótipo. Embora parte dos participantes tenha considerado o sistema fácil e intuitivo, os feedbacks evidenciaram dificuldades relacionadas à precisão do reconhecimento de voz e à consistência das respostas geradas pela inteligência artificial. Também foram identificadas limitações de acessibilidade decorrentes da ausência de outras formas de comunicação, demonstrando que a interação exclusivamente por voz pode restringir a utilização do sistema por determinados públicos.
+
+Conclui-se que o TerraByte AI alcançou seu propósito de desenvolver um mascote virtual tridimensional integrado a uma inteligência artificial conversacional, permitindo aplicar, na prática, conceitos de Interação Humano-Computador e explorar novas possibilidades de interação entre pessoas e sistemas inteligentes. Entretanto, a avaliação demonstrou que ainda existem oportunidades de aprimoramento, principalmente em relação à acessibilidade, à precisão do reconhecimento de fala e à confiabilidade das informações fornecidas pelo assistente.
+
+\section{Agradecimentos}
+Durante o desenvolvimento deste projeto, foram utilizadas ferramentas de inteligência artificial como recursos auxiliares em determinadas etapas da implementação. O ChatGPT foi utilizado como apoio na elaboração e no aperfeiçoamento de trechos de código CSS, na realização de pequenas correções e na resolução de dúvidas relacionadas ao desenvolvimento da aplicação.
+
+Também foram utilizadas ferramentas de inteligência artificial para auxiliar na criação e preparação do modelo tridimensional do mascote. Nesse processo, o Tencent Hunyuan 3D foi empregado na geração inicial do modelo a partir de uma imagem de referência.
+
+As ferramentas mencionadas foram utilizadas como apoio ao processo de desenvolvimento, cabendo à autora a análise, a seleção, a adaptação e a integração dos resultados ao projeto, bem como a realização dos testes e ajustes necessários para o funcionamento da aplicação.
+
+\bibliographystyle{plain}
+
+\bibliography{sbc-template}
+\cite{aframe}
+\cite{blender}
+\cite{duckduckgo}
+\cite{terrabyteai}
+\cite{css}
+\cite{html}
+\cite{javascript}
+\cite{webspeech}
+\cite{ollama}
+\cite{express}
+\cite{nodejs}
+\cite{qwen}
+
+
+
+
+\end{document}
